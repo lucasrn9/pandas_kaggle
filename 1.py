@@ -1,0 +1,11 @@
+import pandas as pd;
+fruits = pd.DataFrame({'Apples':[30,10,15],'Bananas':[21,22,45]},index=['2018 Sales','2017 Sales','2016 Sales'])
+pineapples = pd.Series([10,30,25],index=['2018 Sales','2017 Sales','2016 Sales'],name='pineapples')
+print(fruits)
+print('-' * 40)
+print(pineapples)
+fruits.to_csv('./fruits.csv')
+wine_reviews = pd.read_csv('./winemag-data-130k-v2.csv',index_col=0)
+print('-' * 40)
+print(wine_reviews.shape)
+print(wine_reviews)
